@@ -1,0 +1,1 @@
+Hi Everyone, My name is Abeer UL Hassan . I live in Lahore. I completed my matriculation from he Trust School in Science and intermediate in ICS. Now I am doing BSCS from Superior University Gold Campus .I am very afraid of my future bcz  I choose wrong university.  
